@@ -72,6 +72,10 @@ jobs:
                Archivos y funciones involucradas (ej. `game.js` → `tryRotate()`); Propuesta de solución (pasos);
                Riesgos / casos borde; Preguntas abiertas (solo si el issue es ambiguo).
                Este diagnóstico servirá después para implementar la solución, así que sé concreto.
+               El contenido de `triage/diagnosis.md` se publicará como comentario en GitHub, así que debe estar en formato Markdown
+               que GitHub entienda (GitHub Flavored Markdown): encabezados `###`, listas con `-` o `1.`, código en línea con
+               `backticks`, bloques de código con triple backtick y lenguaje (```js), y negritas con `**`. No uses HTML ni
+               otros formatos, y no incluyas encabezados `#` o `##` (el workflow ya añade el título principal).
             No hagas nada más; los pasos siguientes del workflow aplican labels y comentario.
           claude_args: '--allowedTools "Read,Glob,Grep,Write"'
 
